@@ -1,0 +1,23 @@
+ID,Day Range,Workstream,Milestone / Task,Owner,Dependency,Deliverable / Evidence,Exit Criteria,Status,Priority
+M01,1-2,Kickoff,Confirm executive sponsor and stakeholder roster,CEO,Engagement kickoff,Approved stakeholder list,Named sponsor and owners,Not started,High
+M02,1-3,Scope,Validate service description and customer commitments,CEO + Sales + Legal,M01,Customer commitment summary,Key uptime and incident terms identified,Not started,High
+M03,1-5,Scope,Validate architecture and data-flow diagrams,CTO + Engineering,M01,Approved architecture and data-flow diagrams,Production components and data flows mapped,Not started,High
+M04,1-5,Scope,Confirm in-scope systems and environments,CTO + GRC,M03,System boundary and inventory,Management confirms boundary and exclusions,Not started,High
+M05,3-7,Inventory,Build asset and software inventory,Engineering + IT,M03,Asset inventory,Production and supporting assets have owners,Not started,High
+M06,3-7,Inventory,Build workforce and privileged-access population,HR + IT,M01,User and privileged account exports,Population completeness confirmed,Not started,High
+M07,4-8,Vendor Risk,Create vendor inventory and criticality tiers,Procurement + GRC,M04,Vendor register,Material service providers identified,Not started,High
+M08,5-10,Risk,Conduct initial risk assessment workshop,GRC + Control Owners,M03-M07,Initial risk register,Risks rated with owners and treatments,Not started,High
+M09,5-10,Governance,Assign control owners and backups,CEO + GRC,M04,Control ownership matrix,Every priority control has accountable owner,Not started,High
+M10,6-12,Policies,Review and tailor ten core policies,Policy Owners,M09,Policy drafts and review log,Owners review content and exceptions,Not started,Medium
+M11,8-12,Vendor Risk,Collect vendor assurance and contract artifacts,Procurement,M07,Vendor due-diligence folder,High-risk vendors have review records or gaps,Not started,High
+M12,10-15,Access,Walk through joiner/mover/leaver process,HR + IT,M06,Process walkthrough and sample records,Approvals and timing can be demonstrated,Not started,High
+M13,10-16,Engineering,Walk through change management and deployment,Engineering Lead,M05,PR/ticket/deployment samples,Approval, testing, and deployment traceable,Not started,High
+M14,12-18,Operations,Review logging, monitoring, and incident response,Security + DevOps,M05,Configuration review and incident workflow,Alert ownership and escalation defined,Not started,High
+M15,12-18,Availability,Review backup and disaster recovery process,DevOps Lead,M03,Backup configuration and DR plan,RTO/RPO and restoration test plan agreed,Not started,High
+M16,14-20,Confidentiality,Validate data classification and retention,Data Owner + Engineering,M03,Data inventory and retention schedule,Data types and handling rules documented,Not started,Medium
+M17,15-22,Gap Assessment,Map current practices to proposed controls,GRC + Control Owners,M08-M16,Control gap assessment,Each control has design/implementation status,Not started,High
+M18,18-24,Remediation,Prioritize remediation by risk and effort,CTO + GRC,M17,Remediation backlog,Owners and target dates assigned,Not started,High
+M19,20-26,Evidence,Establish restricted evidence repository and naming convention,GRC + IT,M09,Evidence index and permissions,Access restricted and evidence traceable,Not started,Medium
+M20,21-27,Testing,Perform initial control walkthroughs and sample review,GRC + Owners,M17-M19,Walkthrough notes and sample results,Exceptions recorded with follow-up actions,Not started,High
+M21,25-28,Reporting,Prepare readiness status and open-risk summary,GRC,M18-M20,Management status report,Top gaps and decisions clearly presented,Not started,High
+M22,29-30,Management Review,Hold 30-day management checkpoint,CEO + CTO + GRC,M21,Meeting minutes and decisions,Scope, risks, remediation and next phase approved,Not started,High
